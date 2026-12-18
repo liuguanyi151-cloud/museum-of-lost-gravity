@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>倒悬的地层 ｜ 失去重力的博物馆 · 视觉审查</title>
+<link rel="stylesheet" href="review.css">
+</head>
+<body>
+<header><a class="mark" href="#0/1" aria-label="回到序厅">
+<svg viewBox="0 0 44 44" width="42" height="42" fill="none" stroke="currentColor">
+<ellipse cx="22" cy="13" rx="19" ry="7"/><ellipse cx="22" cy="17" rx="19" ry="7"/><ellipse cx="22" cy="21" rx="19" ry="7"/><ellipse cx="22" cy="25" rx="19" ry="7"/><ellipse cx="22" cy="29" rx="19" ry="7"/>
+</svg><span>MUSEUM OF<br>LOST GRAVITY</span></a>
+<div class="mid">失去重力的博物馆　 /　视觉审查<span>　 02</span></div>
+<div class="actions"><button id="archive">作品图集</button><button id="watch">播放成片　▷</button></div></header>
+<div class="layout">
+<aside><div class="eyebrow">SPACES <span>09</span></div><nav id="rooms"></nav>
+<div class="summary"><div>展厅巡检　/　ED. 02</div><p>108 组固定机位<br>45 张展览摄影<br>02′20″ 电影漫游</p>
+<a href="final/walk.mp4">走馆全程 ↗</a></div></aside>
+<main>
+<div class="heading"><div><div class="eyebrow" id="en"></div><h1 id="title"></h1></div>
+<div class="modes"><button data-mode="wipe">叠合</button><button data-mode="twins">并排</button><button data-mode="single">定稿</button></div></div>
+<div class="stage wipe" id="stage">
+<figure id="old"><img alt="原片"><figcaption>01　原片</figcaption></figure>
+<figure id="new"><img alt="第二版"><figcaption>02　定稿</figcaption></figure>
+<div id="handle"><span>‹　›</span></div>
+<input id="mix" type="range" min="0" max="100" step=".1" aria-label="拖动比较同机位原片和定稿" value="42">
+</div>
+<div class="caption"><div class="controls"><button id="prev" aria-label="上一机位">←</button><b id="position"></b><button id="next" aria-label="下一机位">→</button></div>
+<span id="note"></span><div><button id="zoom">放大　↗</button></div></div>
+<div id="thumbs" class="grid"></div>
+<article><div class="col"><h2>01　观察与取舍</h2><p id="issue"></p><p id="choice"></p><h3>尚未解决</h3><p id="cost"></p></div>
+<div class="col"><h2>02　逐项评定 <small> / 10</small></h2><div id="scores"></div></div></article>
+<section><h2>03　造型试镜 <small>DESIGN STUDIES</small></h2>
+<div id="studies" class="grid"></div>
+<p class="quiet">同一机位的三次实景试拍，点击查看原图。各厅保留方案与定稿有进一步差异。试拍时公用通道与灯光也在调整。</p></section>
+<section><h2>04　工程复拍 <small>WORK PRINTS</small></h2>
+<div id="proof" class="grid"></div>
+<p class="quiet" id="meta"></p></section>
+<section><h2>05　展览摄影 <small>2560 × 1440</small></h2>
+<div id="plates" class="grid"></div></section>
+<section><h2>06　运动检查 <small>WALKTHROUGH & FILM</small></h2>
+<div id="motion" class="grid"></div>
+<p class="quiet">走馆记录由相同脚本在两个版本的实时引擎中驱动，无声，10 帧／秒。画面仅含渲染画布。成片采用独立运镜、30 帧／秒与立体声配乐，含白室尾声。</p></section>
+<footer><span>← →　切换机位　　↑ ↓　切换展厅</span><button id="return">返回顶部 ↑</button></footer>
+</main></div>
+<dialog id="viewer"><div class="bar"><span id="info"></span><a id="raw" target="_blank" rel="noopener">原文件 ↗</a><button id="exit">关闭　×</button></div><div class="media" id="media"></div>
+<div class="bar" id="roll"><button id="back">←　上一张</button><span id="count"></span><button id="forward">下一张　→</button></div></dialog>
+<script src="notes.js"></script><script src="review.js"></script>
+</body></html>
